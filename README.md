@@ -6,7 +6,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 以下按当前编译清单列出。下载时可在固件文件名中查找对应的机型标识。
 
-### LEDE
+### 基于LEDE修改编译（补充了部分机型支持）
 
 | 机型 | CPU 型号 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 | 小米 CR6606 | MT7621AT | 支持 | `xiaomi_mi-router-cr6606` |
 | 兆能 M2 | IPQ6000 | 支持 | `zn_m2` |
 
-### LibWrt
+### 基于LibWrt修改编译
 
 | 机型 | CPU 型号 | NSS 版本 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 | 小米 AX1800（RM1800） | IPQ6000 | 12.5 | 仅有线（`NO-WIFI`） | `xiaomi_ax1800` |
 | 兆能 M2 | IPQ6000 | 12.5 | 仅有线（`NO-WIFI`） | `zn_m2` |
 
-### Quens（IPQ50XX-OpenWrt-NSS）
+### 基于Quens（IPQ50XX-OpenWrt-NSS）修改编译（补充了部分机型支持）
 
 | 机型 | CPU 型号 | NSS 版本 | 分区布局 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,6 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 ## 下载与刷机
 
-请在 GitHub Releases 中下载与设备型号、硬件版本和分区布局匹配的固件。标有 `NO-WIFI` 的版本仅用于有线网络。
+请在 [GitHub Releases](https://github.com/jiange6666/JWRT/releases) 中下载与设备型号、硬件版本和分区布局匹配的固件。标有 `NO-WIFI` 的版本仅用于有线网络。
 
 刷机前请备份配置，并使用对应机型的 SHA256 校验文件验证固件完整性。
