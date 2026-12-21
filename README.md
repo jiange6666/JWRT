@@ -10,11 +10,11 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 | 机型 | CPU 型号 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- |
-| 荣耀 XT50/FUR-602/FUR-603（114M大分区） | MT7981 | 支持 | `honor_fur-602-expand` |
-| 京东云百里 AX6000（RE-CS-05/RE-CP-03） | MT7986A | 支持 | `jdcloud_re-cs-05` |
 | 烽火 HG5585F-CU | AN7581 | 支持 | `fiberhome_hg5585f-cu` |
-| 诺基亚 XG-040G-MD（UBI 版） | AN7581 | 无内置 Wi-Fi | `nokia_xg-040g-md-ubi` |
 | 红米 AX5（RA67） | IPQ6000 | 支持 | `redmi_ax5` |
+| 京东云百里 AX6000（RE-CS-05/RE-CP-03） | MT7986A | 支持 | `jdcloud_re-cs-05` |
+| 诺基亚 XG-040G-MD（UBI 版） | AN7581 | 无内置 Wi-Fi | `nokia_xg-040g-md-ubi` |
+| 荣耀 XT50/FUR-602/FUR-603（114M大分区） | MT7981 | 支持 | `honor_fur-602-expand` |
 | 小米 AX1800（RM1800） | IPQ6000 | 支持 | `xiaomi_rm1800` |
 | 小米 AX3000T | MT7981B | 支持 | `xiaomi_mi-router-ax3000t` |
 | 小米 CR660X/TR60X | MT7621AT | 支持 | `xiaomi_mi-router-cr6606` |
@@ -24,10 +24,10 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 | 机型 | CPU 型号 | NSS 版本 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- | --- |
-| 京东云亚瑟（RE-SS-01） | IPQ6000 | 11.4 / 12.5 | 支持 | `jdcloud_re-ss-01` |
 | 飞利浦 LY1800 | IPQ6010 | 11.4 / 12.5 | 支持 | `philips_ly1800` |
 | 红米 AX5 JDCloud版（RA50） | IPQ6000 | 11.4 / 12.5 | 支持 | `redmi_ax5-jdcloud` |
 | 红米 AX5（RA67） | IPQ6000 | 12.5 | 仅有线（`NO-WIFI`） | `redmi_ax5` |
+| 京东云亚瑟（RE-SS-01） | IPQ6000 | 11.4 / 12.5 | 支持 | `jdcloud_re-ss-01` |
 | 小米 AX1800（RM1800） | IPQ6000 | 12.5 | 仅有线（`NO-WIFI`） | `xiaomi_ax1800` |
 | 兆能 M2 | IPQ6000 | 12.5 | 仅有线（`NO-WIFI`） | `zn_m2` |
 
@@ -35,9 +35,9 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 | 机型 | CPU 型号 | NSS 版本 | 分区布局 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- | --- | --- |
-| 沛喆 PZ-L8 | IPQ5018 | 12.2 | UBOOTMOD | 支持 | `cmcc_pz-l8-ubootmod` |
-| 中国移动 RAX3000Q(Y) | IPQ5018 | 12.2 | UBOOTMOD | 支持 | `cmcc_rax3000q-ubootmod` |
-| 小米 AX6000（RA72） | IPQ5018 | 12.5 | UBOOTMOD | 支持 | `xiaomi_ax6000-ubootmod` |
+| 沛喆 PZ-L8 | IPQ5018 | 12.2 | 大分区 ubootmod | 支持 | `cmcc_pz-l8-ubootmod` |
+| 小米 AX6000（RA72） | IPQ5018 | 12.5 | 大分区 ubootmod | 支持 | `xiaomi_ax6000-ubootmod` |
+| 中国移动 RAX3000Q(Y) | IPQ5018 | 12.2 | 大分区 ubootmod | 支持 | `cmcc_rax3000q-ubootmod` |
 
 ## 致谢
 
