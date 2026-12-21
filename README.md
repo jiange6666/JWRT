@@ -10,6 +10,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 
 | 机型 | CPU 型号 | Wi-Fi | 固件标识 |
 | --- | --- | --- | --- |
+| Cudy TR3000（128MB/256MB） | MT7981 | 支持 | `cudy_tr3000` |
 | 烽火 HG5585F-CU | AN7581 | 支持 | `fiberhome_hg5585f-cu` |
 | 红米 AX5（RA67） | IPQ6000 | 支持 | `redmi_ax5` |
 | 京东云百里 AX6000（RE-CS-05/RE-CP-03） | MT7986A | 支持 | `jdcloud_re-cs-05` |
