@@ -39,6 +39,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 | 沛喆 PZ-L8 | IPQ5018 | 12.2 | 大分区 ubootmod | 支持 | `cmcc_pz-l8-ubootmod` |
 | 小米 AX6000（RA72） | IPQ5018 | 12.5 | 大分区 ubootmod | 支持 | `xiaomi_ax6000-ubootmod` |
 | 中国移动 RAX3000Q(Y) | IPQ5018 | 12.2 | 大分区 ubootmod | 支持 | `cmcc_rax3000q-ubootmod` |
+| 红米 AX3000 CR880X(CR8806/CR8808/CR8809) | IPQ5000 | 12.5 | 大分区 ubootmod | 支持 | `redmi-ax3000-ubootmod` |
 
 ## 致谢
 
