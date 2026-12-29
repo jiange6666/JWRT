@@ -74,6 +74,15 @@ sha256sum /lib/firmware/ath11k/IPQ5018/hw1.0/board-2.bin
 
 **手动切换 BDF**：无需重新刷机。通过 SSH 登录路由器，按需执行以下命令中的**一条**：
 
+| 命令 | 作用 |
+| --- | --- |
+| `cr880x-bdf m81` | 强制使用 M81 BDF（EPA b24） |
+| `cr880x-bdf m79a` | 强制使用 M79A BDF（IPA b10） |
+| `cr880x-bdf auto` | 恢复自动识别 |
+| `cr880x-bdf default` | 强制使用仓库默认 BDF |
+
+**切换成功后执行 `reboot` 重启路由器，设置才会生效。**
+
 
 #### M79B主板双频无线及 NSS 硬件加速专项适配：
 
@@ -85,15 +94,6 @@ sha256sum /lib/firmware/ath11k/IPQ5018/hw1.0/board-2.bin
 - 本固件已通过双频 BDF 封装校验、无线校准模拟测试及 NSS 单 CPU 口拓扑回归测试，5 GHz 无线恢复情况、NSS 实际加速效果及长期运行稳定性仍待实机验证。本固件仅适用于对应硬件版本及兼容的 116.5 MiB 大分区 U-Boot，禁止与原厂双分区及其他主板版本固件混刷。
 
 
-
-| 命令 | 作用 |
-| --- | --- |
-| `cr880x-bdf m81` | 强制使用 M81 BDF（EPA b24） |
-| `cr880x-bdf m79a` | 强制使用 M79A BDF（IPA b10） |
-| `cr880x-bdf auto` | 恢复自动识别 |
-| `cr880x-bdf default` | 强制使用仓库默认 BDF |
-
-**切换成功后执行 `reboot` 重启路由器，设置才会生效。**
 
 ## 致谢
 
