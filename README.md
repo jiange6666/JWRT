@@ -44,6 +44,13 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 | 小米 AX3000T (高通) | IPQ5018 | 12.2 | 大分区 ubootmod (116.5MB) | 支持 | `xiaomi_mi-router-ax3000t-qualcommax` （尚未发布）|
 
 
+#### 解锁分区写入权限命令如下
+
+```sh
+lsmod | grep -q mtd-rw || insmod /lib/modules/$(uname -r)/mtd-rw.ko i_want_a_brick=1; lsmod | grep mtd-rw
+```
+
+
 #### M81 / M79A 主板 2.4 GHz 无线专项适配
 
 针对部分 M81、M79A 主板刷入 OpenWrt 后出现的 2.4 GHz 信号弱、覆盖范围小、速率低等问题（俗称“无线残血”），本固件分别从红米 AX3000（M81）和 CR8809（M79A）的原厂固件中提取无线板级数据（BDF），重新封装为 ath11k 驱动支持的 `board-2.bin`。
