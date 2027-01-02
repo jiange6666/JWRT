@@ -41,7 +41,7 @@ JWRT 是一个个人基于 OpenWrt 的路由器固件定制项目。项目以 LE
 | 中国移动 RAX3000Q(Y) | IPQ5018 | 12.2 | 大分区 ubootmod | 支持 | `cmcc_rax3000q-ubootmod` |
 | 红米 AX3000<br>小米 CR880X（M81/M79A） | IPQ5000 | 12.2 | 大分区 ubootmod (116.5MB) | 支持 | `redmi-ax3000-ubootmod` |
 | 小米 CR881X<br>小米 CR880X（M79B） | IPQ5018 | 12.2 | 大分区 ubootmod (116.5MB) | 支持 | `cr881x-ubootmod` |
-| 小米 AX3000T (高通) | IPQ5018 | 12.2 | 大分区 ubootmod (116.5MB) | 支持 | `xiaomi_mi-router-ax3000t-qualcommax` （尚未发布）|
+| 小米 AX3000T (高通) | IPQ5018 | 12.2 | 大分区 ubootmod (116.5MB) | 支持 | `xiaomi_mi-router-ax3000t-qualcommax` |
 
 
 #### 解锁分区写入权限命令如下
